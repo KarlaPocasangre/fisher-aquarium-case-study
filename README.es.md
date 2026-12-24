@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-Plataforma de comercio electrónico para una tienda física de mascotas en El Salvador: sitio web, panel administrativo, app Android y la API que los une. Fui **líder técnico full-stack** de un equipo de cinco personas. Lo hicimos para un cliente real entre julio y diciembre de 2026, dentro de la materia Implantación de Sistemas de la Universidad de Sonsonate.
+Plataforma de comercio electrónico para una tienda física de mascotas en El Salvador: sitio web, panel administrativo, app Android y la API que los une. Fui **líder técnica full-stack** de un equipo de cinco personas. Lo hicimos para un cliente real entre julio y diciembre de 2026, dentro de la materia Implantación de Sistemas de la Universidad de Sonsonate.
 
 `Next.js 16` · `React 19` · `NestJS 12` · `PostgreSQL` · `Prisma 7` · `Kotlin + Jetpack Compose` · `Playwright`
 
