@@ -1,0 +1,4 @@
+# Solo se publica el caso de estudio y los PDF públicos.
+# Las fuentes LaTeX incluyen la sección interna del equipo.
+docs/*
+!docs/pdf/
